@@ -6,7 +6,7 @@ rendered with Three.js/WebGL and GSAP.
 
 ## Live demo
 
-https://muse.ai/s/100-000-love-messages-a-c91ac7dc-xic73xfse5cxhc/3NAcY0poczCkqJuxfhhoYs6H0fRwkegn5IY4_Vxs8oQ
+https://pavankumar1804.github.io/rosee/
 
 ## Run locally
 
